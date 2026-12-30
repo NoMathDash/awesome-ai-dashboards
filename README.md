@@ -6,11 +6,12 @@
 
 <p align="center">
   <b>Build a live business dashboard with ChatGPT, Claude or Gemini. No math. No code. No typing numbers in.</b><br>
-  25 copy-paste prompts · a free Square → Google Sheets script · a map of where every industry's numbers already live
+  25 copy-paste prompts · a Claude skill that builds it for you · a free Square → Google Sheets script · a map of where every industry's numbers already live
 </p>
 
 <p align="center">
   <a href="https://nomathdash.ai"><b>Use the prompts with one-click copy →</b></a>
+  &nbsp;·&nbsp; <a href="#let-claude-build-it">Let Claude build it</a>
   &nbsp;·&nbsp; <a href="#quick-start">Quick start</a>
   &nbsp;·&nbsp; <a href="#the-6-step-path">The 6-step path</a>
   &nbsp;·&nbsp; <a href="#industry-map">Industry map</a>
@@ -23,6 +24,20 @@
 Most small businesses already collect every number they need. It's in Square, Toast, QuickBooks, Shopify or the booking app. Nobody sees those numbers on one screen.
 
 AI can now build that screen for you in an afternoon. **The hard part isn't the tool. It's knowing what to ask.** This repo is what to ask.
+
+## Let Claude build it
+
+Skip the copy-paste. This repo includes a **[Claude skill](skills/dashboard-builder/SKILL.md)** that walks you through all 6 steps by itself: it asks about your business, picks your numbers, connects your POS and builds the sheet.
+
+**Easiest:** paste this into Claude (or any AI chat that can read links):
+
+```text
+Read https://github.com/NoMathDash/awesome-ai-dashboards/blob/main/skills/dashboard-builder/SKILL.md and follow it to build me a live dashboard for my business. Ask me one question at a time.
+```
+
+**Claude Code:** tell it `install the skill at github.com/NoMathDash/awesome-ai-dashboards/tree/main/skills/dashboard-builder`, or copy that folder into `~/.claude/skills/`.
+
+**Claude app:** download the folder as a zip and upload it in the Skills section of Claude's settings.
 
 ## Quick start
 
